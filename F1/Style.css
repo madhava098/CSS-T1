@@ -1,0 +1,75 @@
+.container{
+    /* border: 2px solid black; */
+    height: 600px;
+    padding-top: 40px;
+    padding-left: 150px;
+}
+.container2{
+    padding-top: 50px;
+}
+.child1{
+    display: inline-block;
+    /* border: 2px solid green; */
+    width: 200px;
+    height: 300px;
+    margin-left: 50px;
+}
+.child2{
+    display: inline-block;
+    /* border: 2px solid green; */
+    width: 200px;
+    height: 300px;
+    margin-left: 50px;
+}
+.child3{
+    display: inline-block;
+    /* border: 2px solid green; */
+    width: 200px;
+    height: 300px;
+    margin-left: 50px;
+}
+.child4{
+    display: inline-block;
+    /* border: 2px solid green; */
+    width: 200px;
+    height: 300px;
+    margin-left: 50px;
+}
+img{
+    width: 100%;
+}
+.head{
+    padding-right: 75px;
+    padding-top: 10px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+.main{
+    padding-left: 75px;
+}
+.ph{
+    padding-left: 285px;
+    width:800px;
+}
+.text{
+    text-align: center;
+}
+.vlog{
+    padding-top: 300px;
+}
+.Foot{
+    display: inline-block;
+    /* border: 2px solid; */
+    padding-left: 100px;
+}
+.POPULAR{
+    display: inline-block;
+    /* border: 2px solid; */
+    /* padding-right: 30px; */
+    margin-left: 75px;
+    padding-left: 60px;
+}
+.footer{
+    margin-top: 100px;
+    /* background-color:brown; */
+}
